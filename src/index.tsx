@@ -1,6 +1,5 @@
 import "normalize.css";
 import "@fontsource/ubuntu/400.css";
-import "@fontsource/ubuntu/700.css";
 import "@fontsource/ubuntu-condensed/400.css";
 import { createRoot } from "react-dom/client";
 
