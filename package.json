@@ -60,7 +60,7 @@
     "jotai": "^3.0.1",
     "lodash": "^4.17.21",
     "lodash-es": "^4.17.21",
-    "memoize-one": "^6.0.0",
+    "memoize-one": "^7.0.0",
     "normalize.css": "^8.0.1",
     "p-limit": "^7.1.0",
     "p-memoize": "^9.0.0",
